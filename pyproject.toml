@@ -1,0 +1,29 @@
+[project]
+name = "microagent"
+version = "0.1.0"
+description = "智能 Agent + RAG 任务自动化系统"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "pydantic-settings>=2.7.0",
+    "sqlalchemy[asyncio]>=2.0.0",
+    "aiosqlite>=0.20.0",
+    "chromadb>=0.5.0",
+    "httpx>=0.28.0",
+    "python-multipart>=0.0.18",
+    "langchain>=1.3.9",
+    "langchain-deepseek>=1.1.0",
+    "langchain-mcp-adapters>=0.3.0",
+    "mcp>=1.27.2",
+    "langchain-core>=1.4.7",
+    "langchain-community>=0.4.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.25.0",
+    "httpx>=0.28.0",
+]
